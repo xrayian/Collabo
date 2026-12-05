@@ -3,6 +3,7 @@
 <div align="center">
   <h3>Collaborative Screen Sharing, Multi-User Live Annotation & Crystal-Clear Voice</h3>
   <p>Engineered for high-bandwidth engineering design reviews, pair programming, and product walkthroughs.</p>
+  <p><a href="https://collabo-backend.eastasia.cloudapp.azure.com"><b>🚀 Try the live demo</b></a></p>
 </div>
 
 ---
@@ -67,8 +68,8 @@ graph TD
 
 ### 2. Installation
 ```bash
-git clone https://github.com/your-username/collabo.git
-cd collabo
+git clone https://github.com/xrayian/Collabo.git
+cd Collabo
 npm install
 ```
 
